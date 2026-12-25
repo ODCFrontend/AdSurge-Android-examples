@@ -21,6 +21,12 @@ dependencyResolutionManagement {
                 includeGroupByRegex("com\\.google.*")
             }
         }
+        maven {
+            url = uri("https://sdkstatic.adsurge.com/sdk/repository")
+            content {
+                includeGroup("com.adsurge.sdk")
+            }
+        }
         mavenLocal()
         mavenCentral()
     }

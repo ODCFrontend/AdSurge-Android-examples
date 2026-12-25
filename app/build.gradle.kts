@@ -19,5 +19,5 @@ android {
 }
 
 dependencies {
-    implementation("com.adsurge.sdk:adn-sdk:2.0.1")
+    implementation("com.adsurge.sdk:adn-sdk:2.1.0")
 }
